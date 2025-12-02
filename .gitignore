@@ -1,0 +1,47 @@
+# compiled output
+/dist
+/tmp
+/out-tsc
+/build
+
+# dependencies
+/node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+/.angular/cache
+.angular/cache
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Angular environment files
+src/environments/environment.prod.ts
+src/environments/environment.ts
+
+# Optional: Firebase / Secrets
+.firebase/
+*.env
